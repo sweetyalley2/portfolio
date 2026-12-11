@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth dark" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sweety Alley | Frontend &amp; Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Sweety Alley, a Frontend & Software Developer working with React, TypeScript, Node.js, MongoDB, REST APIs and Salesforce."
+    />
+    <meta
+      name="keywords"
+      content="Sweety Alley, Frontend Developer, Software Developer, Full Stack Developer, React, TypeScript, Node.js, Express, MongoDB, REST APIs, Salesforce, Apex"
+    />
+    <meta name="author" content="Sweety Alley" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sweety-alley-portfolio.vercel.app/" />
+    <meta property="og:title" content="Sweety Alley | Frontend &amp; Software Developer" />
+    <meta
+      property="og:description"
+      content="Portfolio of Sweety Alley, a Frontend & Software Developer working with React, TypeScript, Node.js, MongoDB, REST APIs and Salesforce."
+    />
+    <meta property="og:image" content="/favicon.svg" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="Sweety Alley | Frontend &amp; Software Developer" />
+    <meta
+      property="twitter:description"
+      content="Portfolio of Sweety Alley, a Frontend & Software Developer working with React, TypeScript, Node.js, MongoDB, REST APIs and Salesforce."
+    />
+
+    <!-- Theme Initialization Script (Defaults to dark editorial slate unless light explicitly stored) -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('theme');
+          var theme = stored === 'light' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', theme);
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+            document.documentElement.classList.remove('light');
+          } else {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.classList.add('light');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Google Fonts: Cormorant Garamond, Plus Jakarta Sans, JetBrains Mono, Alex Brush -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="font-sans antialiased overflow-x-hidden">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
